@@ -1,0 +1,40 @@
+/* draw all the child divs sidewise */
+.outside{
+    display: flex;
+    /* ensures multi-row flex */
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+    /* horizontal align for flex */
+    justify-content: center;
+    padding: 10px;
+    gap: 10px;
+    background-color: teal;
+    border-radius: 16px;
+}
+
+/* class defined for common attr */
+.child-div{
+    border-radius: 16px;
+    /* border: width type color */
+    border: 2px solid black;
+    height: 25vh;
+    width: 25vw;
+    padding: 10px;
+}
+
+/* classes defined for unique attr */
+.yellow{
+    background-color: yellow; 
+}
+.orange{
+    background-color: orange; 
+}
+.red{
+    background-color: red;
+}
+.blue{
+    background-color: blue;
+}
+.pink{
+    background-color: pink;
+}

@@ -1,0 +1,62 @@
+body{
+    background-color: aqua;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.gray{
+    color: gray;
+}
+.black{
+    color: black;
+    font-weight: bold;
+    font-size: larger;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    padding: 10px;
+}
+.white{
+    background-color: white;
+}
+.border{
+    border-radius: 15px;
+    padding: 10px;
+}
+.card {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.showcase{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 10px;
+    gap:15px
+}
+.badge{
+    padding: 10px;
+    display: inline-block;
+}
+.purple{
+    color: purple;
+    background-color: #ede9fe;
+}
+.amber{
+    color: #92400e;
+    background-color: #fef3c7;
+}
+.red{
+    color: red;
+    background-color: #fee2e2;
+}
+.details{
+    font-weight: lighter;
+    font-size: smaller;
+}
+.bar{
+    border-radius: 20px;
+    height: 10px;
+}
+.bargray{
+    background-color: gainsboro;
+}
