@@ -1,0 +1,87 @@
+body{
+    background: linear-gradient(90deg, #0061FF, #60EFFF);
+    margin: 0px;
+    font-family: sans-serif;
+}
+.platform{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    padding: 15px;
+}
+.name{
+    color: peachpuff;
+}
+.cardcolor{
+    background-color: white;
+    border-radius: 20px;
+    width: 800px;
+    height: 300px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 6px rgba(rgb(0, 0, 0),0.30 );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.name{
+    color: brown;
+    font-weight: bolder;
+    font-size: xx-large;
+}
+.badge{
+    display: inline-block;
+}
+.blue{
+    background-color: blue;
+    color: violet;
+}
+.green{
+    background-color: green;
+    color: greenyellow;
+}
+.border{
+    padding: 10px;
+    border-radius: 20px;
+}
+.shadow{
+    box-shadow: 0 5px 5px rgb(0, 0, 0);
+}
+.padding{
+    padding: 15px;
+}
+.stats{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+    padding: 2px;
+}
+.assets{
+    font-size: larger;
+    font-weight: bold;
+}
+.downloads{
+    font-size: larger;
+    font-weight: bold;
+}
+.hovers:hover{
+    cursor: pointer;
+    background-color: wheat;
+}
+.assets:hover{
+    cursor: pointer;
+    color: black;
+    transform: translateY(-2px)
+}
+.downloads:hover{
+    cursor: pointer;
+    color: black;
+    transform: translateX(2px)
+}
+.brown{
+    color: brown;
+}
+.navy{
+    color: navy;
+}
+
