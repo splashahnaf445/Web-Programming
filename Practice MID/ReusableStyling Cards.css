@@ -1,5 +1,5 @@
 body{
-    background-color: aqua;
+    background: linear-gradient(115deg,  #0061FF,#60EFFF);
     margin: 0px;
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -18,14 +18,16 @@ body{
     padding: 10px;
 }
 .white{
-    background-color: white;
+    background: rgba(255,255,255,0.30);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255,255,255,0.50);
 }
 .border{
     border-radius: 15px;
     padding: 10px;
 }
-.card {
-    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+.card{
+    box-shadow: 0 2px 8px rgba(0,0,0,0.60);
 }
 .showcase{
     display: grid;
@@ -58,5 +60,32 @@ body{
     height: 10px;
 }
 .bargray{
-    background-color: gainsboro;
+    background-color: grey;
+}
+.fillpurple{
+    background-color: purple;
+    width: 85%;
+    height: 100%;
+}
+.fillred{
+    background-color: red;
+    width: 40%;
+    height: 100%;
+}
+.fillamber{
+    background-color: #92400e;
+    width: 60%;
+    height: 100%;
+}
+.economy{
+    display: grid;
+    grid-template-rows: repeat(3,1fr);
+    padding: 15px;
+    gap: 15px;
+}
+.check{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 15px;
 }

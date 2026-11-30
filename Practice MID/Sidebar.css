@@ -1,0 +1,39 @@
+body{
+    background: radial-gradient(circle at center,blue,grey);
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.section{
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    gap:80px;
+}
+.pad{
+    padding: 20px;
+}
+.sidebar{
+    background-color: navy;
+    font-size: medium;
+}
+.nav{
+    display: grid;
+    grid-template-columns: repeat(10 1fr);
+    padding: 10px;
+    gap: 25px;
+    color: white;
+    height: 100vh;
+}
+.nav a{
+     text-decoration: none;
+}
+.top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.border{
+    border-radius: 15px;
+}
+.serach{
+    height: 10px;
+}
