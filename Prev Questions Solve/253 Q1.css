@@ -1,0 +1,103 @@
+body{
+    font-family: sans-serif;
+    margin: 2px;
+}
+.skyblue{
+    color: #3f46a4;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.links a{
+    text-decoration: none;
+}
+.links{
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.brown{
+    color: brown;
+}
+.pad{
+    padding: 10px;
+}
+.bdy{
+    background-color: #eceff4;
+}
+.left{
+    background-color: #eff6fe;
+    flex: 1.1;
+}
+.licol{
+    color: #71adec;
+    font-size: 10px;
+    list-style: none;
+}
+.btn{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 15px;
+}
+.green{
+    background-color: #50ad50;
+}
+/*Unused box that i tried to implement, before list items ;) */
+.box{
+    height: 2px;
+    width: 2px;
+    box-sizing: border-box;
+}
+.btn1{
+    color: white;
+}
+.btn2{
+    color: #3f46a4;
+    border: 2px solid #3f46a4;
+    background-color: transparent;
+}
+.border{
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+.bdy{
+    display: flex;
+    flex-direction: row;
+}
+.right{
+    background-color: white;
+    flex: 0.9;
+}
+.frm{
+    display: grid;
+    grid-template-rows: repeat(9,auto);
+    gap: 5px;
+}
+.frm input{
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.blue{
+    background-color: #3f46a4;
+}
+.col{
+    color: #6bf570;
+}
+.btn3{
+    color : white;
+}
+.margin{
+    margin: 20px;
+}
+.frm h4{
+    text-align: center;
+}
+.frm h6{
+    text-align: center;
+}
