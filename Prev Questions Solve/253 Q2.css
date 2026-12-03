@@ -1,0 +1,106 @@
+body{
+    background-color: white;
+    font-family: sans-serif;
+    margin: 5px;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.links{
+    display: grid;
+    grid-template-columns: repeat(5,auto);
+    gap: 10px;
+}
+.links a{
+    text-decoration: none;
+}
+.right{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+.pad{
+    padding: 10px;
+}
+.bold{
+    font-weight: bold;
+}
+.hmcol{
+    color: #c1cdff;
+}
+.font{
+    color: black;
+}
+.js{
+    text-align: center;
+    background-color: #536ffe;
+    color: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    padding: 30px;
+    font-size: larger;
+}
+.bdy{
+    background-color: #ebebeb;
+}
+.txt{
+    color: #555555;
+}
+.grid1{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero1{
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    gap: 10px;
+}
+.white{
+    background-color: white;
+}
+.border{
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+.mid{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.reveneu{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+.hero2{
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    gap: 40px;
+}
+.blue{
+    background-color: #c1cdff;
+}
+.green{
+    background-color: #9efe1e;
+}
+.ylw{
+    background-color: #febd57;
+}
+.fill{
+    background-color: gray;
+    height: 5px;
+    width: 100%;
+}
+.blf{
+    width: 90%;
+    background-color: #c1cdff;
+}
