@@ -97,10 +97,20 @@ body{
 }
 .fill{
     background-color: gray;
-    height: 5px;
     width: 100%;
 }
 .blf{
     width: 90%;
     background-color: #c1cdff;
+}
+.grn{
+    background-color: #9efe1e;
+    width: 50%;
+}
+.yellow{
+    background-color: #febd57;
+    width: 60%;
+}
+.ht{
+    height: 6px;
 }
