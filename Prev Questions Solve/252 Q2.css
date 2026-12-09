@@ -1,0 +1,98 @@
+body{
+    background-color: aliceblue;
+    margin: 0px;
+    font-family: sans-serif;
+}
+.navy{
+    color: navy;
+}
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: gainsboro;
+}
+.section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+.account{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+.pad{
+    padding: 20px;
+}
+.account a{
+    text-decoration: none;
+}
+.section a{
+    text-decoration: none;
+}
+.bold{
+    font-weight: bold;
+}
+.main{
+    display: grid;
+    grid-template-columns: 500px 1fr;
+}
+.left{
+    background: linear-gradient(to right,skyblue,gray);
+}
+.sems{
+    display: grid;
+    grid-template-rows: repeat(3 1fr);
+    gap:3px;
+}
+.semesters{
+    display: inline-block;
+    background-color: aqua;
+    margin-bottom: 2px;
+}
+.border{
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+.notice{
+    background-color: white;
+}
+.btn{
+    color: white;
+    background: linear-gradient(to right,navy,yellow);
+    width: 150px;
+    height: 70px;
+    margin-top: 5px;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.header{
+    color: white;
+}
+.one{
+    background:linear-gradient(to right,green,white)
+}
+.tab{
+    width: 100%;
+}
+.reg{
+    background-color: white;
+}
+.frm{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background-color: white;
+}
+.footer{
+    background-color: green;
+    align-content: center;
+    color: white;
+    text-align: center;
+}
