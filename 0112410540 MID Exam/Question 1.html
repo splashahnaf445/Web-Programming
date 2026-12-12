@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ques 1</title>
+    <link rel="stylesheet" href="Question 1.css">
+</head>
+<body>
+    <div class="main">
+        <div class="side pad white">
+            <h2>UIU Library</h2>
+            <p>Central Library Desk</p>
+            <br>
+            <div class="links">
+                <div class="strong" href="#">Issue Book</div>
+                <a href="#">Return Book</a>
+                <a href="#">Members</a>
+                <a href="#">Catalogue</a>
+                <a href="#">Fines</a>
+                <a href="#">Reports</a>
+                <a href="#">Settings</a>
+            </div>
+        </div>
+        <div class="bdy pad">
+            <div class="top pad">
+                <div class="header">
+                    <h2>Book Issue Desk</h2>
+                    <p>Sunday, 17 Januray 2027</p>
+                </div>
+                <input class="search" type="search" placeholder="Search by time,author or ISBN">
+            </div>
+            <div class="upper pad border">
+                <h3>Issue a Book</h3>
+                <span class="badge">Member Details</span>
+                <div class="box">
+                    <div class="box1">
+                        <div class="select">
+                            <label>Member ID</label>
+                            <input type="text" placeholder="011XXXXXXX";
+                        </div>
+                        <label for="Department">
+                            <input type="checkbox" value="CSE">
+                        </label>
+                    </div>
+                    <h5>Member Type</h5>
+                    <label>
+                        <input type="radio" name="Student" value="Student" checked>Student
+                    </label>
+                    <label>
+                        <input type="radio" name=Faculty" value="faculty">Faculty
+                    </label>
+                    <label>
+                        <input type="radio" name="Staff" value="staff">staff
+                    </label>
+                </div>
+                <div class="details">
+                    <span class="badge">Book Details</span>
+                    <label><input type="text" placeholder="975-XXXXXXXX">ISBN/Accession No.
+                    </label>
+                    <label><input type="text" placeholder="1">Copies
+                    </label>
+                    <label><input type="text" placeholder="mm/dd/yy">Date
+                    </label>
+                    <label><input type="text" placeholder="1">Due Date
+                    </label>
+                </div>
+                <label><input type="text" placeholder="Condition of the book,special notes....">
+                    Remarks
+                </label>
+                <button>Issue Book</button>
+                <button>Reset</button>
+            </div>
+            <h3>Currently Issued Books</h3>
+            <table>
+                <tr style="border: 2px solid black;">
+                    <td style="border: 2px solid black;">#</td>
+                    <td style="border: 2px solid black;">Book Title</td>
+                    <td style="border: 2px solid black;">Member ID</td>
+                    <td style="border: 2px solid black;">Issue Date</td>
+                    <td style="border: 2px solid black;">Due Date</td>
+                    <td style="border: 2px solid black;">Action</td>
+                    <td style="border: 2px solid black;">Status</td>
+                </tr>
+                <tr style="border: 2px solid black;">
+                    <td style="border: 2px solid black;">1</td>
+                    <td style="border: 2px solid black;">Databse System concepts</td>
+                    <td style="border: 2px solid black;">05241541</td>
+                    <td style="border: 2px solid black;">03 Jan 2027</td>
+                    <td style="border: 2px solid black;">3 Jun 2028</td>
+                    <td style="border: 2px solid black;">Return</td>
+                    <td style="border: 2px solid black;">Due today</td>
+                </tr>
+                <tr style="border: 2px solid black;">
+                    <td style="border: 2px solid black;">#</td>
+                    <td style="border: 2px solid black;">Compuer Networking</td>
+                    <td style="border: 2px solid black;">453435354</td>
+                    <td style="border: 2px solid black;">5 jun</td>
+                    <td style="border: 2px solid black;">Due Date</td>
+                    <td style="border: 2px solid black;">Action</td>
+                    <td style="border: 2px solid black;">Status</td>
+                </tr>
+                <tr style="border: 2px solid black;">
+                    <td style="border: 2px solid black;">#</td>
+                    <td style="border: 2px solid black;">Book Title</td>
+                    <td style="border: 2px solid black;">Member ID</td>
+                    <td style="border: 2px solid black;">Issue Date</td>
+                    <td style="border: 2px solid black;">Due Date</td>
+                    <td style="border: 2px solid black;">Action</td>
+                    <td style="border: 2px solid black;">Status</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

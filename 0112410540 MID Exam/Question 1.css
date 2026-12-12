@@ -1,0 +1,60 @@
+body{
+    background-color: #f3f1ec;
+    margin: 0px;
+    font-family: sans-serif;
+}
+.main{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 15px;
+}
+.pad{
+    padding: 20px;
+}
+.white{
+    color: white;
+}
+.side a{
+    text-decoration: none;
+    color: white;
+}
+.side{
+    background-color: #1e4d3a;
+    height: 100%;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+.strong{
+    background: #2f6b52;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+.top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.upper{
+    background-color: white;
+}
+.select{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+.badge{
+    background-color: #2f6b52;
+    color: white;
+    height: 3px;
+    border-radius: 20px;
+}
+.details{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
