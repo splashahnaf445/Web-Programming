@@ -1,0 +1,138 @@
+body{
+    margin: 2px;
+    font-family: sans-serif;
+    background-color: aliceblue;
+}
+.nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #191970;
+}
+.links{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+.pad{
+    padding: 15px;
+}
+.links a{
+    text-decoration: none;
+    color: white;
+}
+.account a{
+    text-decoration: none;
+    color: white;
+}
+.white{
+    color: white;
+}
+.account{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+.logo{
+    display: inline-block;
+    height: 50px;
+    border-radius: 100%;
+    background-color: blueviolet;
+    color: white;
+    text-align: center;
+}
+.bdy{
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 20px;
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding: 20px;
+    background-color: blue;
+}
+.sidebar a{
+    text-decoration: none;
+    color: white;
+}
+.features{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+}
+.border{
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+.cola{
+    background-color: #2b3a66;
+}
+.colb{
+    background-color: #5c2e70;
+}
+.colc{
+    background-color: #193e4f;
+}
+.white{
+    color: white;
+}
+p{
+    color: white;
+}
+.stat{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+.progress{
+    background-color: pink;
+    height: 10px;
+    border-radius: 25px;
+    width: 100%;
+}
+.brown{
+    background-color: burlywood;
+    height: 10px;
+    border-radius: 25px;
+    width: 90%;
+}
+.lavender{
+    background-color: lavender;
+    height: 10px;
+    border-radius: 25px;
+    width: 90%;
+}
+.stat{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.stats{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.sky{
+    background-color: skyblue;
+}
+.applications{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.attr p{
+    color: gray;
+}
+.first{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    background-color: white;
+}
