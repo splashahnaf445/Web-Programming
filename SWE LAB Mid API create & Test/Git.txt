@@ -1,0 +1,13 @@
+mkdir product-inventory-api
+git init
+git add .
+git commit -m "Initial project setup"
+git push origin master
+git switch -c feature/product-crud
+git switch feature/product-crud
+git add .
+git commit -m "Added git commands as txt file"
+git add .
+git commit -m "Added api and database file"
+git switch master
+git merge "feature/product-crud"

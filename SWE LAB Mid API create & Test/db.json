@@ -1,0 +1,25 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Noodles",
+            "category": "Food",
+            "price": 800,
+            "stocks": 3.75
+        },
+        {
+            "id": 2,
+            "name": "Cake",
+            "category": "Food",
+            "price": 650,
+            "stocks": 1.75
+        },
+        {
+            "id": 3,
+            "name": "Noodles Korean",
+            "category": "Food",
+            "price": 2000,
+            "stocks": 34.75
+        }
+    ]
+}
